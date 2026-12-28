@@ -9,7 +9,7 @@ A night-shift time-management game. Run a 24-hour Indonesian corner shop from 10
 - 7 nights with a last guest on the final one, plus an endless overtime mode
 - 15 customers to collect, 12 achievements and 7 shop upgrades
 - Counterfeit notes, unpaid tabs, blackouts, a leaking roof and a thieving cat
-- Online leaderboard for the endless mode (Supabase); the rest of the game works offline
+- Online leaderboard for the endless mode: optional Google login, one locked nickname per account (Supabase). Everything else works offline
 - One HTML file with inline SVG art and Web Audio sound, works offline
 
 Open `index.html` to play. It fits phones in portrait or landscape, and laptops.

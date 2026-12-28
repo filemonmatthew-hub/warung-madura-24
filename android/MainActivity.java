@@ -19,6 +19,15 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setTextZoom(100);
+        web.setWebViewClient(new WebViewClient() {
+            // Google login only works in a real browser, so web links leave the app
+            @Override public boolean shouldOverrideUrlLoading(WebView v, String url) {
+                if (!url.startsWith("https://")) return true;
+                try { startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))); }
+                catch (android.content.ActivityNotFoundException e) { }
+                return true;
+            }
+        });
         setContentView(web);
         web.loadUrl("file:///android_asset/index.html");
     }
