@@ -2,7 +2,7 @@
 
 ![cover](docs/cover.webp)
 
-**[Play in the browser](https://www.filemon-portofolio.my.id/games/warung-madura.html)** | **[Download for Android](https://github.com/filemonmatthew-hub/warung-madura-24/raw/main/WarungMadura.apk)** (Android 7+)
+**[Play in the browser](https://www.filemon-portofolio.my.id/games/warung-madura.html)** | **[itch.io](https://dragoanza.itch.io/warung-madura-24-jam)** | **[Download for Android](https://github.com/filemonmatthew-hub/warung-madura-24/raw/main/WarungMadura.apk)** (Android 7+)
 
 A night-shift time-management game. Run a 24-hour Indonesian corner shop from 10 pm to dawn: grab orders, brew coffee, pump petrol, do the change in your head, and keep the tuyul out of the till. The UI is in Indonesian.
 
